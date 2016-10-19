@@ -19,4 +19,6 @@ In addition to finding a work or exploring more works of an artist you want to k
 
 An art teacher at a grade school can send their students to ArtSnob to simply browse and naturally end up around art-pieces that entertain them. 
 
+ArtSnob is simple, we don't have ads and browsing our online gallery is fast and intuitive to you, the user. Our information is not cluttered, it is there and it is ready for you to explore.
+
 #Members
