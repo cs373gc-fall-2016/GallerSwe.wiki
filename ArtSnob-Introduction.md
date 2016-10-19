@@ -22,3 +22,4 @@ An art teacher at a grade school can send their students to ArtSnob to simply br
 ArtSnob is simple, we don't have ads and browsing our online gallery is fast and intuitive to you, the user. Our information is not cluttered, it is there and it is ready for you to explore.
 
 #Members
+* **Cullen Bounds** - I'm a senior at the University of Texas studying Computer Science and am a member of the Plan II Honors program in the College of Liberal Arts. I love to travel and talk to people, to hear their stories and carry them with me every time I come home. In the summer of 2016, I completed a 4500 mile bike ride from Austin to Anchorage, Alaska to raise money for cancer research and patient support. It is my proudest accomplishment. When I'm not programming, I enjoy camping with my friends and craft beer. 
