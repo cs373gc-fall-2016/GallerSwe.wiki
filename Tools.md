@@ -7,7 +7,8 @@ For front end implementation, ArtSnob is using
 # Back-End
  
 * [Digital Ocean](https://www.digitalocean.com/)
-* [Apiary](https://apiary.io/)
+* [API Blueprint](https://apiblueprint.org/) is the format of the API design document. See the [language specification](https://github.com/apiaryio/api-blueprint/blob/master/API%20Blueprint%20Specification.md).
+* [Apiary](https://apiary.io/) serves as the team's API Blueprint editor, syntax checker, and renderer. View the [rendered documentation](http://docs.artsnob2.apiary.io).
 * [Flask](http://flask.pocoo.org/)
 
 # Embedding Media Services
