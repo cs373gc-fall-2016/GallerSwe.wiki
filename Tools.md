@@ -3,6 +3,7 @@ For front end implementation, ArtSnob is using
 
 * [BootStrap](http://getbootstrap.com/) w/ Grayscale CSS theme from [here](https://startbootstrap.com/template-overviews/grayscale/).
 * [Flask](http://flask.pocoo.org/)
+* The tables were sorted using a javascript file found [here](http://www.kryogenix.org/code/browser/sorttable/).
 
 # Back-End
  
