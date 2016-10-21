@@ -16,3 +16,11 @@ Style is a resource that can be used to describe and categorize an artist, an ar
 
 ##Nationalities
 Nationalities are a bit unique from the other resources insofar as they are solely a product of the other three resources. They cannot be found through the Artsy API, and must be created based on the data gathered about the artists and their works and styles. The API abstracts this detail away however and leaves a consistent interface with the other resources. It provides a name, which uniquely identifies it and links to artists, artworks, and styles in common with that nationality. 
+
+#Style and Layout
+
+As an art website, we knew that creating an aesthetically pleasing UI/UX had to be a priority. We wouldn't want to take away from the experience of beautiful artwork with an ugly UI! We went with a minimalistic approach, using a black background and white text. The dark background was designed to put emphasis on the art pieces themselves.
+ 
+The splash page welcomes you into your art browsing experience with the image of a gallery. If you scroll down, there is a small carousel that serves as a "sneak peak" into the rest of the site. We kept the carousel hidden below the primary view in the splash page in order to maintain our minimalistic style. 
+
+The navigation bar at the top gives helps the user easily transition between pages. It is easy to navigate between models or back to the splash page from any point in the website. The navigation bar also aids in the flow of website by giving the user perspective on where they are.
