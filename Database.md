@@ -20,9 +20,13 @@ As with style, geographical region is based on the artist's nationality. The fea
 Below holds the relationships by each model.
 
 ##Artist
-One instance for artist will have one artwork, for simplicity. This will hold true for style and geographical region, as well. Each artist will have many artists related to it. This will create a many to many relationship between artist and itself. There will be an association table containing a primary key from the conjunction of the related artists ids, with two foreign keys of the individual artists.
+One instance for artist will have one artwork, for simplicity. This will hold true for style and geographical region, as well. Each artist will have many artists related to it. This will create a many to many relationship between artist and itself. There will be an association table containing a primary key from the conjunction of the related artists ids with two foreign keys of the individual artist's id.
 
 ##Artwork
-One instance of artwork will have one artist, medium, and geographical region. Artwork will have a many to many relation with itself for related pieces. There will be an association table containing a primary key from the conjunction of the related artwork ids.
+One instance of artwork will have one artist, medium, and geographical region. Artwork will have a many to many relation with itself for related pieces. There will be an association table containing a primary key from the conjunction of the related artwork ids with two foreign keys of the individual artwork's id.
 
 ##Style
+One instance of style will have one time period. One style will be related to many artists. Style will have a many to many relationship with itself for related styles. There will be an association table containing a primary key from the conjunction of the related style ids with two foreign keys of the individual style's id.
+
+##Geographic Region
+One instance of geographic region will have several artists. This will lead to a one to many relation with the artist model. The artist attribute will be a foreign key of the geographical region. The other attributes will be pulled from the artist model such as piece and style.
