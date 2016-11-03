@@ -5,6 +5,9 @@ For front end implementation, ArtSnob is using
 * [Flask](http://flask.pocoo.org/) was used as our backend web framework.
 * AngularJS was used to handle routing, templates and controllers so that the performance of browsing our site is fast and efficient.
 * The tables were sorted using a javascript file found [here](http://www.kryogenix.org/code/browser/sorttable/).
+* We used [this](https://codepen.io/crashy/pen/JoKMgG) code to implement the background carousel on our flash page.
+
+The front end began as a primarily Django based web framework, but we overhauled the entire platform for Phase II to implement Angular. We set up a system of controllers, services and templates in order to create the website. Each individual detail page is an offshoot of its table page, making performance faster and access back to the tables themselves quick.
 
 # Back-End
  
