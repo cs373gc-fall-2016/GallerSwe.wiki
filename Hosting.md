@@ -7,9 +7,10 @@ Following [this tutorial](https://github.com/marksteve/blog/blob/master/posts/de
 3. SSH in: 
 
     ```````ssh root@<DROPLET_PUBLIC_IP_ADDRESS>```````
-    ```````# If you're not using default keys (id_rsa)```````
-    ```````ssh root@<DROPLET_PUBLIC_IP_ADDRESS> -i <PATH_TO_PRIVATE_KEY>```````
-4. 
+
+4. If prompted, answer yes to permission request.
+5. After setting up our virtual environment, we begin setup with unicorn.
+6. 
 
 ##Database on Server-side##
 Our scraper made sure to create a database on our droplet, so that our site interface could pull the data from it's local source.
