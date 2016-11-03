@@ -12,7 +12,9 @@ Following [this tutorial](https://github.com/marksteve/blog/blob/master/posts/de
 5. After setting up our virtual environment using pip and brew:
 
     ````apt-get install python-setuptools````
+
     ````easy_install -U pip````
+
 
 , we begin setup with gunicorn, a wsgi 
 6. 
