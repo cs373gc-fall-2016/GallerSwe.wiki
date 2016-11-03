@@ -6,9 +6,9 @@ Following [this tutorial](https://github.com/marksteve/blog/blob/master/posts/de
 2. For our image, we selected an Ubuntu stable release 14.04.
 3. SSH in: 
 
-    >ssh root@<DROPLET_PUBLIC_IP_ADDRESS>
-    ># If you're not using default keys (id_rsa)
-    >ssh root@<DROPLET_PUBLIC_IP_ADDRESS> -i <PATH_TO_PRIVATE_KEY>
+    ssh root@<DROPLET_PUBLIC_IP_ADDRESS>
+    # If you're not using default keys (id_rsa)
+    ssh root@<DROPLET_PUBLIC_IP_ADDRESS> -i <PATH_TO_PRIVATE_KEY>
 
 4. 
 
