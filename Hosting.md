@@ -9,7 +9,12 @@ Following [this tutorial](https://github.com/marksteve/blog/blob/master/posts/de
     ```````ssh root@<DROPLET_PUBLIC_IP_ADDRESS>```````
 
 4. If prompted, answer yes to permission request.
-5. After setting up our virtual environment, we begin setup with unicorn.
+5. After setting up our virtual environment using pip and brew:
+
+    ````apt-get install python-setuptools````
+    ````easy_install -U pip````
+
+, we begin setup with gunicorn, a wsgi 
 6. 
 
 ##Database on Server-side##
