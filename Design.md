@@ -14,13 +14,13 @@ The artwork resource provided by the API consists of all of the works of the art
 ##Styles
 Style is a resource that can be used to describe and categorize an artist, an artwork or even a region. Styles contain a unique id as a primary key to distinguish them, a description string that details the background and details of a style, and links to the other resources such as the artists, artworks and nationalities that have this style. There is also an image provided in the object that relates to the style.
 
-##Nationalities
-Nationalities are a bit unique from the other resources insofar as they are solely a product of the other three resources. They cannot be found through the Artsy API, and must be created based on the data gathered about the artists and their works and styles. The API abstracts this detail away however and leaves a consistent interface with the other resources. It provides a name, which uniquely identifies it and links to artists, artworks, and styles in common with that nationality. 
+##Collection
+Collections each have a unique id to differentiate each of them in the API, they will also have the foreign keys needed to get the artworks from each of the collections the artworks belong to. Because a collection can have thousands of artworks we are going to either have to add pagination to display a subset at a time in that collection or to only show off a random subset of artwork that belongs to that collection.
 
 #Style and Layout
 
-As an art website, we knew that creating an aesthetically pleasing UI/UX had to be a priority. We wouldn't want to take away from the experience of beautiful artwork with an ugly UI! We went with a minimalistic approach, using a black background and white text. The dark background was designed to put emphasis on the art pieces themselves.
+As an art website, we knew that creating an aesthetically pleasing UI/UX had to be a priority. We wouldn't want to take away from the experience of beautiful artwork with an ugly UI! We went with a minimalist approach, using a black background and white text. The dark background was designed to put emphasis on the art pieces themselves.
  
-The splash page welcomes you into your art browsing experience with the image of a gallery. If you scroll down, there is a small carousel that serves as a "sneak peak" into the rest of the site. We kept the carousel hidden below the primary view in the splash page in order to maintain our minimalistic style. 
+The splash page welcomes you into your art browsing experience with the image of a gallery. If you scroll down, there is a small carousel that serves as a "sneak peak" into the rest of the site. We kept the carousel hidden below the primary view in the splash page in order to maintain our minimalist style. 
 
 The navigation bar at the top gives helps the user easily transition between pages. It is easy to navigate between models or back to the splash page from any point in the website. The navigation bar also aids in the flow of website by giving the user perspective on where they are.
