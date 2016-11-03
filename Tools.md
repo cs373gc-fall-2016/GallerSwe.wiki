@@ -2,7 +2,8 @@
 For front end implementation, ArtSnob is using
 
 * [BootStrap](http://getbootstrap.com/) w/ Grayscale CSS theme from [here](https://startbootstrap.com/template-overviews/grayscale/).
-* [Flask](http://flask.pocoo.org/)
+* [Flask](http://flask.pocoo.org/) was used as our backend web framework.
+* AngularJS was used to handle routing, templates and controllers so that the performance of browsing our site is fast and efficient.
 * The tables were sorted using a javascript file found [here](http://www.kryogenix.org/code/browser/sorttable/).
 
 # Back-End
