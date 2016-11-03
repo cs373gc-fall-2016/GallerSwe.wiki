@@ -21,6 +21,6 @@ Collections each have a unique id to differentiate each of them in the API, they
 
 As an art website, we knew that creating an aesthetically pleasing UI/UX had to be a priority. We wouldn't want to take away from the experience of beautiful artwork with an ugly UI! We went with a minimalist approach, using a black background and white text. The dark background was designed to put emphasis on the art pieces themselves.
  
-The splash page welcomes you into your art browsing experience with the image of a gallery. If you scroll down, there is a small carousel that serves as a "sneak peak" into the rest of the site. We kept the carousel hidden below the primary view in the splash page in order to maintain our minimalist style. 
+The splash page welcomes you into your art browsing experience with the image of a gallery of modern and classic art. We wanted our main page to grab the attention of the viewer and encourage them to explore the website further.
 
 The navigation bar at the top gives helps the user easily transition between pages. It is easy to navigate between models or back to the splash page from any point in the website. The navigation bar also aids in the flow of website by giving the user perspective on where they are.
