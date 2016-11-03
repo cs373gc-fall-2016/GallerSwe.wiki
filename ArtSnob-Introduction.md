@@ -1,15 +1,15 @@
 #Welcome to the ArtSnob wiki!
 
-ArtSnob is a website project for Glenn Downing's CS 373 Software Engineering course. It is the product of the group GallerSwe, comprised of Courtney Bohrer, Alex Ikeda, Rachel Andrews, Cullen Bounds, Sam Fernandez and Chris Komplin. 
+ArtSnob is a website project for Glenn Downing's CS 373 Software Engineering course. It is the product of the group GallerSwe, comprised of Courtney Bohrer, Alex Ikeda, Rachel Andrews, Cullen Bounds, Sam Fernandez and Christopher Komplin. 
 
 ArtSnob is an education tool meant to create a slick, easy and informational platform for art learning and discovery. Explore artists you've just found or see tons of examples of styles you want to become familiar with. The options are all there.
 
 #Why art?
-You can look at art, you can name an artist, you can remember that one painting you saw on your study abroad trip to Italy. But wait. What was it called again?
+You can look at art, you can name an artist, you can remember that one painting you saw on your study abroad trip to the British Museum. But wait, what was it called again?
 
-ArtSnob wants to help you find that one piece you saw that from that one time that you can't remember. Ok, you remember it was Italian. Why not check out European artists and works under our region field? From there, you can move between related artists and similar works to find just what you're looking for.
+ArtSnob wants to help you find that one piece you saw that from that one time that you can't remember. Okay, you remember it was at the British Museum. Why not check out the collection that is at the British Museum and see every artwork listed there? From there, you can move between the artwork or the style of the artwork you see to find the artwork you saw.
 
-Or what if you want to just browse? Get lost in the database containing over 350,000 pieces of art from over 40,000 artists worldwide. 
+Or what if you want to just browse? Get lost in the database containing over 5,000 pieces of art from over 500 artists worldwide. 
 
 Art is culture in its purest and most honest form. The media with which humanity has expressed itself over the centuries has changed to reflect the ebb of politics, religion and social norms, and the pieces encapsulate these little glimpses into the past (or provide new perspectives on the present). 
 
@@ -17,7 +17,7 @@ Art is culture in its purest and most honest form. The media with which humanity
 #User Cases
 In addition to finding a work or exploring more works of an artist you want to know more about, a user can explore pieces by their style. Maybe an aspiring artist in a specific medium is looking for historical inspiration. They can find the named style and go through example works following that style to find pieces they particularly enjoy.
 
-An art teacher at a grade school can send their students to ArtSnob to simply browse and naturally end up around art-pieces that entertain them. 
+An art teacher at a grade school can send their students to ArtSnob to simply browse and naturally end up around art-pieces that entertain them by searching for their favorite artist and seeing other artworks from a similar style. 
 
 ArtSnob is simple, we don't have ads and browsing our online gallery is fast and intuitive to you, the user. Our information is not cluttered, it is there and it is ready for you to explore.
 
@@ -28,7 +28,7 @@ ArtSnob is simple, we don't have ads and browsing our online gallery is fast and
 
 * **Alex Ikeda** - I'm yet another senior at UT Austin studying Computer Science and a member of the Turing Scholars Student Association. Computer science is slowly become more of a passion to me as I get better at designing and creating new programs and applications. There's something satisfying about completing some programming project that actually works. Outside of work some things I like are playing lots of soccer, watching movies, and chilling (also have been trying out tennis lately). I like being active!
 
-* **Christopher Komplin** - I'm a senior at UT Austin studying Computer Science with a focus around game design and production. For the past 6 years I have been programming and creating games starting in Java and moving up to a full game in C++. My favorite part about programming has always been the problem solving; using the tools of a language to get the desired solution.
+* **Christopher Komplin** - I'm a senior at UT Austin studying Computer Science with a focus around game design and production. For the past 6 years I have been programming and creating games starting in Java and moving up to a full game in C++. My favorite part about programming has always been the problem solving; using the tools of a language to get a desired solution.
 
 * **Courtney Bohrer** - I am in my final semester here at UT. I am also studying Computer Science with a minor in French. I completed most of my French minor during a semester abroad in Paris. Ever since that semester I have been unsuccessfully fighting off the travel bug. I will spend next semester traveling some more before beginning my post-college adult life as a Software Engineer at Facebook in their Seattle office. I have worked in iOS in the past but I haven't quite specialized yet because I am still really interested in everything. Outside of tech and travel, I enjoy dance, reading and being outside. I really love the lake. I love water skiing, tubing and all boat activities. 
 
