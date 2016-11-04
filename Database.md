@@ -1,11 +1,11 @@
 # Overview
-Below is the the our current design of our database. The models are still flexible and are will require further work.
-
+Below is the the our current design of our database. Though it is beyond what is expected of us for this project, we believe this database will provide the best user experience of for our users. 
+![](http://yuml.me/ec4bbbc1)
 #Models
-There are four main models in our database, which consists of artists, artwork, style, and the Collecting institution the artwork belongs to. Artists will have household artist names to artists known within the artwork, ranging from Andy Warhol to Pablo Picasso. Artwork will include pieces from the artists. Style is the classified style of the artworks. Collection is associated to each artwork and will show what region they are being stored in.
+There are four main models in our database, which consists of artists, artwork, style, and the Collecting institution the artwork belongs to. Artists will have household artist names to artists known within the artwork, ranging from Andy Warhol to Pablo Picasso. Artwork will include pieces from the artists. Style is the classified style of the artworks. Collection is associated to each artwork and will show what region they are being stored in. Collections can range from local users on our API website to the National Museum of Art.
 
 ##Artist
-Artist has the attributes of name, birthday, hometown, gender, and a list of artworks they have made. Every Artist has a story and we plan on telling that with the name and basic background attributed of each artist. To keep it simple we chose to display the name, birthday and gender. The hometown is also displayed to show that every artist has a beginning and a starting place just like a grade school child who could be browsing the website. Followed by a list of their artwork that has the information required to give a clear understanding of each individual piece.
+Artist has the attributes of name, birthday, hometown, gender, and a list of artworks they have made. Every Artist has a story and we plan on telling that with the name and basic background attributed of each artist. To keep it simple we chose to display the name, birthday and gender. The hometown is also displayed to show that every artist has a beginning and a starting place just like a grade school child who could be browsing the website. Followed by a list of their artwork that has the information required to give a clear understanding of each individual piece. 
 
 ##Artwork
 Artwork will consist the seven different attributes; title, category, medium, artist, collection, style and date. Just as with artist, each artwork tells a different story while it is being created it is given a date that it is finished, a title and each piece of art also has an artist. While creating the artwork each piece of art has a category that it can be placed in, a medium that describes how the art was made and a style that describes how the art looks and feels. Finally, as the art is finished and shown off to the world many artworks have found themselves into a collection.
@@ -18,7 +18,7 @@ The Collection will tell the end story of each artwork describing where it has c
 
 #Relationships
 Below holds the relationships by each model.
-
+![](http://yuml.me/f0b76bb6)
 ##Artist
 Each artist will have many artworks related to it. This will create a many to many relationship between artist and itself. There will be an association table containing a primary key from the conjunction of the artwork that the artist with that unique artist ID has created.
 
