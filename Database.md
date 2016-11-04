@@ -31,3 +31,7 @@ Each Style has a many to many relationship to artwork because every artwork will
 
 ##Collection
 Each Collection will have one to many artworks. There will be an association table containing a primary key from the conjunction of the artwork that the Collection with that unique artwork ID belongs to.
+
+#Database Design
+
+Our database was created with SQLAlchemy with Flask and is hosted on PostgreSQL. We obtain the ids from the Artsy API, and maintain the same ids in our database. We did this for ease of maintaining the integrity of the data as well as ensuring the many connections we have will be in place.
