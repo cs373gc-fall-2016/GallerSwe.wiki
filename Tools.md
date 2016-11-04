@@ -17,5 +17,6 @@ The front end began as a primarily Django based web framework, but we overhauled
 * [Flask](http://flask.pocoo.org/)
 * [Requests](http://docs.python-requests.org/) is a Python HTTP library. Requests' simple functions for HTTP methods and its JSON parsing capabilities were invaluable in writing a scraper for the Artsy API.
 * [SQLAlchemy](http://www.sqlalchemy.org/) is a SQL toolkit for Python. The Declarative API allowed the team to define data models and easily expand on those models while the concept for Artsnob developed. SQLAlchemy provides a simplified interface to the underlying database and does not restrict access to plain SQL.
+* [PostgreSQL](https://www.postgresql.org/) serves as the Artsnob database via SQLAlchemy.
 
 # Embedding Media Services
