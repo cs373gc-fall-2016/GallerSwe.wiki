@@ -31,6 +31,3 @@ Each Style has a many to many relationship to artwork because every artwork will
 
 ##Collection
 Each Collection will have one to many artworks. There will be an association table containing a primary key from the conjunction of the artwork that the Collection with that unique artwork ID belongs to.
-
-# Data Scraping
-The [Artsy API](https://developers.artsy.net/) is the primary data source for Artsnob. Artsy's RESTful web service provides information about thousands of artists, artworks, and art collectors as JSON objects. Once our models and their relationships were implemented with SQLAlchemy all that was needed to build the database was a Python script using the Requests library. It was simple to iterate over all data exposed by the API thanks to its paginated responses.
