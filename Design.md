@@ -28,3 +28,9 @@ The splash page welcomes you into your art browsing experience with the image of
 The navigation bar at the top gives helps the user easily transition between pages. It is easy to navigate between models or back to the splash page from any point in the website. The navigation bar also aids in the flow of website by giving the user perspective on where they are.
 
 Artist, Style and Collection model pages all contain tables which list a selection of pieces relevant to each individual instance for the user to browse between. The pieces are listed with their dates and mediums. It was a choice to leave out artist, so that no bias would go into selecting a piece to check out, rather we wanted the viewer to select pieces with interesting titles and media to discover new pieces and artists.
+
+#Search
+
+For our search, we give results based on a textual search of every attribute of every instance of every model. The results come in a form of a linkable instance and the context of where the search phrase was found. These results are separated by which model they are from. The results are also separated into two groups: one as if the query searched for the entire query string and one as if the query was for every word in the query string. These results link back to individual instance pages where the phrase was found.
+
+To generate these results, the backend queries the database for every instance of every model. Each of these results are then examined to see if they contain the query string, and if they do, the relevant information (name of instance, id for linking, and context) are added to the result list. This list is given to the front end in the form of a JSON object available at the /search/<phrase> route. The front end then uses this information to build a page containing these results in a more human readable manner.
