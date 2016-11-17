@@ -26,3 +26,5 @@ As an art website, we knew that creating an aesthetically pleasing UI/UX had to 
 The splash page welcomes you into your art browsing experience with the image of a gallery of modern and classic art. We wanted our main page to grab the attention of the viewer and encourage them to explore the website further.
 
 The navigation bar at the top gives helps the user easily transition between pages. It is easy to navigate between models or back to the splash page from any point in the website. The navigation bar also aids in the flow of website by giving the user perspective on where they are.
+
+Artist, Style and Collection model pages all contain tables which list a selection of pieces relevant to each individual instance for the user to browse between. The pieces are listed with their dates and mediums. It was a choice to leave out artist, so that no bias would go into selecting a piece to check out, rather we wanted the viewer to select pieces with interesting titles and media to discover new pieces and artists.
