@@ -1,9 +1,9 @@
 # Critique of Artsnob
 ### What did we do well?
-The design our website has a very modern look that fits in well with our theme of art. The splash page is eye-catching and leads the audience to further peruse the website. The data that we have is well formatted and consistent across the different tables.
+The design of our website has a very modern look that fits with our theme of art. The splash page is eye-catching and leads the audience to further peruse the website. The data that we have is well formatted and consistent across the different tables.
 
 ###What did we learn?
-We learned about the depth and variety of art. We find world renowned artists to ancient artists an art snob would know. We know the essential information needed for any art piece: the artist and the style. We know where we can go to find the art in the website, so the art is not simply and image in the internet. By knowing where to go, the audience can further pursue their interest in art.
+We learned about the depth and variety of art. We find world renowned artists to ancient artists only an art snob would know. We know the essential information needed for any art piece: the artist and the style. We know where we can go to find the art in our website, so the art is not simply and image in the internet but rather an image in real life. By knowing where to go, the audience can further pursue their interest in art.
 
 ###What can we do better?
 The About page can be cleaned up with more essential information. It would be nice to click on the artist on the Artwork table. The individual pages of data do not have the same design quality as the first page. We could have created something more aesthetically pleasing like our splash page. The links on the Collection table should be able to work. If we could have found another API to add more add more features to the tables, our website would have a more substantial amount of information. 
