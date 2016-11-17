@@ -3,6 +3,8 @@ The REST API for the artsnob website gives clients reading access to its art-rel
 
 For the second phase of the project we modified the API more to suit our needs on the front end. Instead of referencing other models in the form of links, models now contain references to the other models in the form of JSON lists that contain name, id pairs. The name will be used for displaying on the screen in order to convey information about the instance to the user. The id is necessary in order to make that name linkable on the page. To connect to the referenced instance, the id can be used to make an API call that returns the appropriate information. This information is then used for the dynamic population of an instance template for that model. In this way, the API provides the most useful abstraction of the database for the front end, providing exactly the information and format that the front end requires.
 
+For the third phase, we wanted to really focus on making the design both pleasing to the eye as well as retaining basic functionality. Pagination was a mystery to us during the second phase, but we were able to handle it in phase three using a smart-table plug in for angular. We also wanted to engage the user with more content in each of the model page templates, so we added tables listing artworks in relevant fields so that the site can really retain its original purpose, engaging a web-surfer in the artwork itself. With such a diverse set of styles as well, some with over 2000 works associated with them, it was our goal to help the user navigate such a dense set of content and data. 
+
 #Resources
 
 ##Artists
