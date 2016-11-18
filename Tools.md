@@ -6,6 +6,7 @@ For front end implementation, ArtSnob is using
 * AngularJS was used to handle routing, templates and controllers so that the performance of browsing our site is fast and efficient. We wanted a dynamic website that enabled fast and seamless transition between models and tables rather than hardcoding everything (essentially impossible). This is why we chose Angular.
 * Using Angular, we built a majority of our tables with [Angular-smart-table](https://lorenzofox3.github.io/smart-table-website/), a tool we found online that perfectly fit our needs. It handles (some of) the sorting, and (some of) the pagination as well. It's built in features allow for an aesthetically pleasing and quick moving browsing experience for the user. 
 * We used [this](https://codepen.io/crashy/pen/JoKMgG) code  as a base to build our background carousel on the splash page. 
+*[D3] (https://d3js.org) was used to create the visualization of the of SWEet Outdoors.
 
 
 The front end began as a primarily Django based web framework, but we overhauled the entire platform for Phase II to implement Angular. We set up a system of controllers, services and templates in order to create the website. Each individual detail page is an offshoot of its table page, making performance faster and access back to the tables themselves quick.
