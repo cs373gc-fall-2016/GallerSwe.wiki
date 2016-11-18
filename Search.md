@@ -1,0 +1,5 @@
+#Search
+
+For our search, we give results based on a textual search of every attribute of every instance of every model. The results come in a form of a linkable instance and the context of where the search phrase was found. These results are separated by which model they are from. The results are also separated into two groups: one as if the query searched for the entire query string and one as if the query was for every word in the query string. These results link back to individual instance pages where the phrase was found.
+
+To generate these results, the backend queries the database for every instance of every model. Each of these results are then examined to see if they contain the query string, and if they do, the relevant information (name of instance, id for linking, and context) are added to the result list. This list is given to the front end in the form of a JSON object available at the /search/<phrase> route. The front end then uses this information to build a page containing these results in a more human readable manner.
