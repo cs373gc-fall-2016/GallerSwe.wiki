@@ -21,4 +21,4 @@ The front end began as a primarily Django based web framework, but we overhauled
 * [SQLAlchemy](http://www.sqlalchemy.org/) is a SQL toolkit for Python. The Declarative API allowed the team to define data models and easily expand on those models while the concept for Artsnob developed. SQLAlchemy provides a simplified interface to the underlying database and does not restrict access to plain SQL.
 * [PostgreSQL](https://www.postgresql.org/) serves as the Artsnob database via SQLAlchemy.
 * CORS handling for browsers was managed by [Flask_Cors](https://flask-cors.readthedocs.io/en/latest/), a simple to use flask add-on that solved the bugs we were facing.
-* [tmux](https://tmux.github.io/) allowed us to run scripts on our droplet via ssh without fear of losing progress due to a severed ssh connection.
+* [tmux](https://tmux.github.io/) allowed us to run scripts on our droplet via ssh without fear of losing progress due to a severed ssh connection. This [quick reference](https://gist.github.com/afair/3489752) was helpful for learning and recalling tmux commands.
