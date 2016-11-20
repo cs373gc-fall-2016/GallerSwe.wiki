@@ -11,7 +11,7 @@ The About page can be cleaned up with more essential information. It would be ni
 ###What puzzled us?
 We should be able to see more of the artists pieces. However, in the scope of this project it is understandable to not have that feature available. We are not sure if the description of style is necessary at the table level. Since we did create the website, we knew there were not many other features available for style. Everything takes forever to load.
 
-# Critique of SwEet Outdoors
+# Critique of SWEet Outdoors
 ###What did they do well?
 The initial splash creates a feeling of outdoors. I want to go to Academy and purchase outdoors merchandise by just looking at the page. The color scheme gives the outdoors feeling, as well. Having the carousel of links rather than images is a feature that is not common in the other websites. It makes SWEet Outdoors stand out among the others. There are many relevant and interconnected features on each table. For example, the events page has enough information for a viewer to attend an event. If this is the goal of the website, their team accomplished the goal. The individual pages are beautiful. Having the background as the image of the park is a much better look than a grey background. From an individual page, we can easily jump to another instance from another table. This exemplifies the interconnected features that the website offers. The team really took advantage of the different media available to them, in terms of pictures and maps.
 
